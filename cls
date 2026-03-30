@@ -1,54 +1,99 @@
-[33mcommit 690fb1ee7e3e0e752cb22f051df22191d15ad789[m[33m ([m[1;31morigin/okechukwu[m[33m)[m
-Merge: 312efbb 6b9d548
-Author: OkechukwuEbogu <okechukwuebogu@outlook.com>
-Date:   Sat Mar 7 13:56:02 2026 -0700
+<!doctype html>
+<html lang="en">
 
-    Merge branch 'main' into okechukwu
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WorkHaven</title>
 
-[33mcommit 312efbbe22aeef47b3b76c89fb33064d0da5d710[m
-Author: Okechukwu Godwin Ebogu <okechukwuebogu@outlook.com>
-Date:   Sat Mar 7 13:50:50 2026 -0700
+    <link rel="stylesheet" href="CSS_Files/general.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-     created templates for a reusable nav, btn and footer
+    <link rel="icon" type="image/png" sizes="16x16" href="images/faviconsLogo/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="images/faviconsLogo/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="images/faviconsLogo/favicon-48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/faviconsLogo/favicon-180.png" />
+</head>
 
-[33mcommit 6b9d548321a81c1ffbcc80dfb32a5e74d411000b[m
-Merge: 33bf002 2dd5ee7
-Author: Marc Kellyanne Bekap <bekapmarck@gmail.com>
-Date:   Thu Feb 26 21:48:01 2026 -0700
+<body>
 
-    Merge pull request #2 from OkechukwuEbogu/Marc
-    
-    test
+    <!-- NAVBAR -->
+    <nav>
+        <div>
+            <img class="logo" src="IMAGES/WorkHavenLogo.png" alt="WorkHaven Logo" />
+        </div>
 
-[33mcommit 2dd5ee78ec3512fba965ed5cfdae909a919eafd9[m
-Author: Marc Kellyanne Bekap <bekapmarck@gmail.com>
-Date:   Thu Feb 26 21:42:18 2026 -0700
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#" target="_blank">Contact</a></li>
+        </ul>
 
-    test
+        <button class="btn">Contact Us</button>
+    </nav>
 
-[33mcommit 33bf002d340f907c74997a211b17cb09d62bc5ce[m
-Merge: e376a32 892a64d
-Author: OkechukwuEbogu <okechukwuebogu@outlook.com>
-Date:   Wed Feb 25 23:29:38 2026 -0700
+    <!-- SAMPLE BUTTON -->
+    <button class="btn">Add button text</button>
 
-    Merge pull request #1 from OkechukwuEbogu/okechukwu
-    
-    first commit
+    <!-- SAMPLE FORM -->
+    <h2>Sample form</h2>
+    <form action="/submit" method="POST">
+        <input type="text" name="username" placeholder="Enter name" />
+        <br />
+        <input type="password" name="password" placeholder="Enter password" />
+        <br />
+        <input type="email" name="email" placeholder="Enter email" />
+        <br />
+        <button type="submit">Send</button>
+    </form>
 
-[33mcommit 892a64d11b1c32e4e0d6d0cd342a1fde4aa63f23[m
-Author: Okechukwu Godwin Ebogu <okechukwuebogu@outlook.com>
-Date:   Wed Feb 25 23:25:36 2026 -0700
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-box">
 
-    first commit
+            <div>
+                <img class="logo" src="IMAGES/WorkHavenLogo.png" alt="WorkHaven Logo" />
+            </div>
 
-[33mcommit e376a324248d15950e6307cba635370e972c1028[m[33m ([m[1;31morigin/killira-branch[m[33m, [m[1;32mmain[m[33m)[m
-Author: Okechukwu Godwin Ebogu <okechukwuebogu@outlook.com>
-Date:   Mon Feb 16 14:05:47 2026 -0700
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:info@workhaven.com">info@workhaven.com</a></p>
+                <p>
+                    Location: Calgary AB, Canada
+                    <i class="fa-solid fa-location-dot"></i>
+                </p>
+            </div>
 
-    phase1 file structure first modification
+            <div>
+                <h3>Social</h3>
+                <p>Instagram <a href="#">instagram link</a></p>
+                <p>Facebook <a href="#">facebook link</a></p>
+            </div>
 
-[33mcommit ac536ad604344a8264136dbc0f703a93e59cbe78[m
-Author: Okechukwu Godwin Ebogu <okechukwuebogu@outlook.com>
-Date:   Mon Feb 16 13:22:34 2026 -0700
+            <div>
+                <h3>Info</h3>
+                <p>Workspace rentals</p>
+                <p>Flexible offices</p>
+            </div>
 
-    phase1 folder structure created
+        </div>
+
+        <!-- MAP -->
+        <div class="map">
+            <iframe src="https://www.google.com/maps?q=Bow+Valley+College+Calgary&output=embed" width="100%"
+                height="400" title="Map showing Bow Valley College Calgary" allowfullscreen loading="lazy">
+            </iframe>
+        </div>
+
+        <em>
+            Group 2 project: A fictional workspace rental company. Course: SODV1201,
+            Introduction to Web Programming. Members: Billy, Okechukwu,
+            Marc Kellyanne & Killira. Copyright &copy; 2026.
+        </em>
+
+    </footer>
+
+</body>
+
+</html>
