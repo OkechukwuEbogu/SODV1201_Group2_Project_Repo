@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "workspaceName": "Downtown Hub",
+    "location": "Downtown Calgary",
+    "price": 45,
+    "status": "available",
+    "amenities": ["Free WiFi", "Parking", "Coffee", "Meeting Rooms"],
+    "image": "/images/img1.jpg"
+  },
+  {
+    "id": 2,
+    "workspaceName": "Beltline Work Loft",
+    "location": "Beltline, Calgary",
+    "price": 40,
+    "status": "available",
+    "amenities": ["Free WiFi", "Standing Desks", "Kitchen", "Bike Storage"],
+    "image": "/images/img2.jpg"
+  },
+  {
+    "id": 3,
+    "workspaceName": "Kensington Creative Space",
+    "location": "Kensington, Calgary",
+    "price": 50,
+    "status": "available",
+    "amenities": ["Free WiFi", "Coffee Bar", "Podcast Room", "Lounge Area"],
+    "image": "/images/img3.jpg"
+  },
+  {
+    "id": 4,
+    "workspaceName": "East Village Work Studio",
+    "location": "East Village, Calgary",
+    "price": 38,
+    "status": "available",
+    "amenities": ["Free WiFi", "Parking", "Meeting Rooms", "Printing"],
+    "image": "/images/img4.jpg"
+  },
+  {
+    "id": 5,
+    "workspaceName": "Mission Cowork Collective",
+    "location": "Mission, Calgary",
+    "price": 42,
+    "status": "available",
+    "amenities": ["Free WiFi", "Coffee", "Private Booths", "Kitchen"],
+    "image": "/images/img5.jpg"
+  },
+  {
+    "id": 6,
+    "workspaceName": "Inglewood Work Lounge",
+    "location": "Inglewood, Calgary",
+    "price": 37,
+    "status": "available",
+    "amenities": ["Free WiFi", "Pet Friendly", "Parking", "Outdoor Patio"],
+    "image": "/images/img6.jpg"
+  },
+  {
+    "id": 7,
+    "workspaceName": "Bridgeland Startup Space",
+    "location": "Bridgeland, Calgary",
+    "price": 48,
+    "status": "available",
+    "amenities": ["Free WiFi", "Whiteboards", "Meeting Rooms", "Snacks"],
+    "image": "/images/img7.jpg"
+  },
+  {
+    "id": 8,
+    "workspaceName": "University District Workspace",
+    "location": "University District, Calgary",
+    "price": 35,
+    "status": "available",
+    "amenities": ["Free WiFi", "Study Rooms", "Coffee", "Printing"],
+    "image": "/images/img8.jpg"
+  },
+  {
+    "id": 9,
+    "workspaceName": "17th Ave Cowork Spot",
+    "location": "17th Avenue SW, Calgary",
+    "price": 44,
+    "status": "available",
+    "amenities": ["Free WiFi", "Parking", "Kitchen", "Lounge"],
+    "image": "/images/img9.jpg"
+  },
+  {
+    "id": 10,
+    "workspaceName": "Stampede Work Hub",
+    "location": "Victoria Park, Calgary",
+    "price": 39,
+    "status": "available",
+    "amenities": ["Free WiFi", "Event Space", "Meeting Rooms", "Coffee"],
+    "image": "/images/img10.jpg"
+  }
+]

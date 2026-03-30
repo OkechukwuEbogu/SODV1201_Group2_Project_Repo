@@ -1,0 +1,26 @@
+{
+  "name": "sodv1201___groupp2_project",
+  "version": "1.0.0",
+  "description": "SODV1201 – Introduction to Web Programming",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OkechukwuEbogu/SODV1201_Group2_Project_Repo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/OkechukwuEbogu/SODV1201_Group2_Project_Repo/issues"
+  },
+  "homepage": "https://github.com/OkechukwuEbogu/SODV1201_Group2_Project_Repo#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
