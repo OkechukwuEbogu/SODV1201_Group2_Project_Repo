@@ -19,13 +19,87 @@ body {
 }
 /* Declared using variables */
 :root {
-  --primary-color: #########;
-  --secondary-color: ############;
-  --tertiary-color: ###########;
-  --light-color: ###########;
+  --primary-color: #0a0a73;
+  --dark-color: #02021a;
+  --shapes-color: #8585b9;
+  --light-color: #e7e7f2;
+  --tertiary-color: #d21b25;
+  /* tertiary color may not be used 95% of the time */
 }
 
 section {
   margin: 0 7rem 6rem 7rem;
   font-size: 1.6rem;
+}
+
+/*************************
+NAVIGATION STYLE
+************************ */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  margin: 0 0.5rem 0 0.5rem;
+  font-size: 1.6rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: inherit;
+}
+nav ul li a:hover {
+  border-bottom: 2px solid var(--tertiary-color);
+}
+.btn {
+  background: var(--primary-color);
+  border: none;
+  padding: 1rem 2rem;
+  color: var(--light-color);
+}
+
+/* FOOTER */
+footer {
+  font-size: 1.2rem;
+  text-align: center;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  padding: 3rem 3rem 1rem 3rem;
+}
+
+footer p > a {
+  color: var(--shapes-color);
+  text-decoration: none;
+}
+footer div h3,
+p {
+  margin-bottom: 2rem;
+}
+
+.footer-box {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  margin-bottom: 2rem;
+}
+/* ICONS */
+.fa-solid {
+  color: var(--shapes-color);
+  font-size: 2rem;
+}
+
+.logo {
+  width: 8rem;
+}
+.map iframe {
+  border: 0;
+  border-radius: 10px;
 }
