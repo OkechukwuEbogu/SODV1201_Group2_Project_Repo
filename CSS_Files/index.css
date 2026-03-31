@@ -1,1 +1,296 @@
-/* contains styles for the landig page. landing page may have signup and login options, as well as navigations, company logo images etc */
+/* =============================================
+   Work Haven — Landing Page Stylesheet (index.css)
+   Color palette: Dark Navy / Indigo / Terracotta
+   ============================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── CSS Variables ── */
+:root {
+  --navy:          #0d1b2a;
+  --navy-mid:      #152336;
+  --navy-light:    #1e3a5f;
+  --indigo:        #2d2de8;
+  --indigo-dark:   #1f1fb8;
+  --indigo-btn:    #3333cc;
+  --terracotta:    #c1694f;
+  --terracotta-lt: #d4845a;
+  --white:         #ffffff;
+  --off-white:     #f0f4f8;
+  --muted:         #8aa0b8;
+  --warm-beige:    #e8ddd0;
+}
+
+/* ── Base ── */
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  padding: 24px;
+}
+
+/* ── Laptop Frame ── */
+.laptop-frame {
+  width: 100%;
+  max-width: 900px;
+  background: var(--navy-mid);
+  border-radius: 18px 18px 6px 6px;
+  padding: 18px 18px 0 18px;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.5),
+    0 10px 30px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.laptop-screen {
+  background: var(--off-white);
+  border-radius: 8px;
+  border: 3px solid var(--indigo);
+  overflow: hidden;
+  position: relative;
+}
+
+.laptop-base {
+  height: 20px;
+  background: linear-gradient(180deg, var(--navy-mid) 0%, var(--navy) 100%);
+  border-radius: 0 0 8px 8px;
+  margin: 0 -18px;
+}
+
+/* ── Page Content ── */
+.page {
+  background: var(--off-white);
+  padding: 32px 40px 40px;
+  position: relative;
+  min-height: 380px;
+  overflow: hidden; /* prevents sparkles from escaping */
+}
+
+/* ── Tagline ── */
+.tagline {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* ── Hero Layout ── */
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+/* ── Left Side ── */
+.hero-left {
+  position: relative;
+}
+
+/* ── Logo Mark ── */
+.logo-mark {
+  margin-bottom: 12px;
+  position: relative;
+  display: inline-block;
+}
+
+.logo-mark img {
+  width: 48px;
+  height: 48px;
+  display: block;
+}
+
+/* ── Sparkle Accents ── */
+.sparkles {
+  position: absolute;
+  top: 10px;
+  left: 160px;
+  pointer-events: none;
+  width: 60px;   /* constrain so it doesn't overflow */
+  height: 55px;
+  overflow: hidden;
+}
+
+.sparkles svg {
+  width: 60px;
+  height: 55px;
+}
+
+/* ── Heading ── */
+.hero-heading {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(64px, 9vw, 88px);
+  line-height: 0.92;
+  letter-spacing: 0.02em;
+  color: var(--navy);
+  margin-bottom: 18px;
+  animation: fadeUp 0.7s ease both;
+}
+
+/* ── Subtext ── */
+.hero-sub {
+  font-size: 13.5px;
+  font-weight: 300;
+  color: #3a4a5c;
+  line-height: 1.6;
+  max-width: 280px;
+  margin-bottom: 32px;
+  animation: fadeUp 0.7s 0.15s ease both;
+}
+
+/* ── CTA Buttons ── */
+.cta-group {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  animation: fadeUp 0.7s 0.28s ease both;
+}
+
+.btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 14px 36px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: var(--indigo-btn);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--indigo-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45, 45, 232, 0.45);
+}
+
+.btn-secondary {
+  background: var(--indigo-btn);
+  color: var(--white);
+}
+
+.btn-secondary:hover {
+  background: var(--indigo-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(45, 45, 232, 0.45);
+}
+
+/* ── Right Side Image Grid ── */
+.hero-right {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 8px;
+  animation: fadeIn 0.8s 0.1s ease both;
+}
+
+.img-cell {
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--warm-beige);
+}
+
+.img-cell.tall {
+  grid-row: span 2;
+  min-height: 220px;
+}
+
+.img-cell:not(.tall) {
+  min-height: 104px;
+}
+
+.img-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.img-cell:hover img {
+  transform: scale(1.04);
+}
+
+/* ── Image Placeholder Fills (gradient shown if photo missing) ── */
+.img-placeholder-1,
+.img-placeholder-2,
+.img-placeholder-3 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.img-placeholder-1 { background: linear-gradient(135deg, #d4a574 0%, #c8956a 40%, #e8c9a0 100%); }
+.img-placeholder-2 { background: linear-gradient(135deg, #c8956a 0%, #d4a574 60%, #b8845a 100%); }
+.img-placeholder-3 { background: linear-gradient(135deg, #b8845a 0%, #c8956a 50%, #d4a574 100%); }
+
+/* Real photo layered over the gradient */
+.cell-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.img-cell:hover .cell-img {
+  transform: scale(1.04);
+}
+
+/* ── Cursor Dot ── */
+.cursor-dot {
+  position: absolute;
+  top: 24px;
+  right: 40px;
+  opacity: 0.4;
+}
+
+/* ── Animations ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.97); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ── Responsive ── */
+@media (max-width: 580px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sparkles {
+    display: none;
+  }
+
+  .page {
+    padding: 24px 24px 32px;
+  }
+}
