@@ -1,0 +1,30 @@
+/* OWNER PAGE */
+
+section {
+  text-align: center;
+  margin-top: 8rem;
+}
+
+/* TITLE */
+section h1 {
+  font-size: 3.5rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+}
+
+/* GRID CARDS */
+.owner-container {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+/* CARD */
+.owner-card {
+  background: white;
+  padding: 2rem;
+  width: 25rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}

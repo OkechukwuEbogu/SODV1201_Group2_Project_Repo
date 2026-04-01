@@ -1,0 +1,43 @@
+/* SIGNUP PAGE */
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+}
+
+.form-card {
+  width: 36rem;
+  background: white;
+  padding: 4rem 3rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.form-card h1 {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 2.5rem;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--shapes-color);
+  border-radius: 6px;
+  font-size: 1.5rem;
+}
+
+.form-card button {
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 6px;
+}
+
+.form-card p {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+}
