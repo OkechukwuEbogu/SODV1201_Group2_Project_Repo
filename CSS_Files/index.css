@@ -1,1 +1,34 @@
 /* contains styles for the landig page. landing page may have signup and login options, as well as navigations, company logo images etc */
+/* HOME PAGE - HERO DESIGN */
+
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  text-align: center;
+}
+
+/* BIG TITLE */
+section h1 {
+  font-size: 5rem;
+  color: var(--primary-color);
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+/* SUBTEXT */
+section p {
+  font-size: 2rem;
+  max-width: 600px;
+  color: var(--dark-color);
+  margin-bottom: 3rem;
+}
+
+/* CALL TO ACTION BUTTON */
+section .btn {
+  font-size: 1.6rem;
+  padding: 1.2rem 3rem;
+  border-radius: 5px;
+}
