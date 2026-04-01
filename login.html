@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -35,4 +35,31 @@
     />
   </head>
   <body></body>
+</html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Work Haven</title>
+  <link rel="stylesheet" href="CSS_Files/login.css">
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+
+      <select id="role" required>
+        <option value="">Login as</option>
+        <option value="owner">Owner</option>
+        <option value="coworker">Coworker</option>
+      </select>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <script src="JS_Files/login_signup.js"></script>
+</body>
 </html>

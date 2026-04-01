@@ -7,7 +7,6 @@ section {
   height: 80vh;
 }
 
-/* CARD */
 .form-card {
   width: 36rem;
   background: white;
@@ -24,7 +23,7 @@ section {
   margin-bottom: 2.5rem;
 }
 
-/* INPUTS */
+
 .form-card input {
   width: 100%;
   padding: 1.2rem;
@@ -48,4 +47,44 @@ section {
   font-size: 1.4rem;
   color: var(--primary-color);
   text-decoration: none;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #1e293b;
+  padding: 50px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+background: #2563eb;
 }
